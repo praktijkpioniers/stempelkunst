@@ -1,0 +1,8 @@
+Pillow
+numpy
+scipy
+trimesh
+manifold3d
+pygame
+PyOpenGL
+PyOpenGL_accelerate

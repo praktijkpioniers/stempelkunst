@@ -1,0 +1,35 @@
+# relief_config.toml — parameters for auto_relief.py
+# Edit and re-run auto_relief.py to iterate without re-typing CLI flags.
+
+[heightmap]
+pixel_size_mm = 0.05   # physical size of one pixel in mm
+bevel_mm      = 0.5    # width of bevel/slope zone in mm
+curve         = "smooth" # linear | smooth | round
+blur_mm       = 0.0    # optional Gaussian blur (0 = off)
+threshold     = 128    # binarisation threshold 0-255
+invert        = false  # swap black and white before processing
+
+[margin]
+margin_mm      = 3.0   # flat border around artwork in mm  (0 = off)
+margin_percent = 0.0   # flat border as % of plate size each side (overrides margin_mm if > 0)
+
+[stl]
+shape             = "round" #"square"   # square | round | stamp
+width_mm          = 50.0       # square: plate width
+height_mm         = 50.0       # square: plate height
+diameter_mm       = 50.0       # round / stamp: plate diameter
+base_thickness_mm = 5.0
+relief_depth_mm   = 0.8
+dome_mm           = -3.0  # sag at center in mm: + = convex face, - = concave dimple (always the actual displacement)
+dome_radius_mm    = 100.0  # sphere radius in mm: controls curve shape; larger = flatter, 0 = derive from dome_mm alone (must be >= plate radius)
+max_size_px       = 1000       # max image dimension; larger images are downsampled
+downsample        = 1          # additional manual downsample factor
+
+# stamp shape only — grip knob on the back of the pressing face
+handle_diameter_mm = 18.0
+handle_height_mm   = 14.0
+
+[output]
+modes          = "both"  # both | positive | negative
+save_heightmap = true    # write the intermediate heightmap PNG
+save_preview   = false   # write a greyscale preview PNG alongside the heightmap

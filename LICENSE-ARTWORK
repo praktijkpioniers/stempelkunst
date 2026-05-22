@@ -1,0 +1,18 @@
+Creative Commons Legal Code
+
+CC0 1.0 Universal — Public Domain Dedication
+
+All artwork in `designs/` and derived outputs in `output/` (STL files, heightmaps, gcode)
+are dedicated to the public domain under CC0. No rights reserved.
+
+You can copy, modify, distribute and use the work for any purpose, even commercially,
+all without asking permission or giving credit (though credit is appreciated).
+
+Full legal text: https://creativecommons.org/publicdomain/zero/1.0/
+
+---
+
+Notes on origin
+
+Some artwork is AI-generated (concept images in `designs/concepts/`), post-processed
+by hand, or redrawn from historical reference material.
